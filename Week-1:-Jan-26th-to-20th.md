@@ -22,8 +22,8 @@
 
 > Assignment 1: Completed
 
-### Important design and architecture decisions:
+## Important design and architecture decisions:
 (Mention the Project Proposal, Wireframes, and Data planning Milestones completed)
 
-### Challenges encountered and how they were addressed:
+## Challenges encountered and how they were addressed:
 > None
