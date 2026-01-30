@@ -23,7 +23,12 @@
 > Assignment 1: Completed
 
 ## Important design and architecture decisions:
-(Mention the Project Proposal, Wireframes, and Data planning Milestones completed)
+- Initial Wireframes Created
+- Key Data Entries Defined:
+  - Student (Student ID, Name, Major, GPA)
+  - Course (Course Code, Prerequisites, Credit Hours, Description, Class Size, Section Offerings)
+  - Degree Requirement (Course Code, Category (Elective/Core Course), Major, GPA Requirements)
+  - Course Enrollment (Student ID, Course Code, Status (Complete, Incomplete), Grade, Term)
 
 ## Challenges encountered and how they were addressed:
 > None
