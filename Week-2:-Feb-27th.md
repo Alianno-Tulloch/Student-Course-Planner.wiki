@@ -5,7 +5,6 @@
 
 ## Decisions made:
 - Reallocating tasks
-- 
 
 ## Blockers/Resolutions:
 - N/A
