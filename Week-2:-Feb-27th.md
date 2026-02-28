@@ -5,6 +5,8 @@
 
 ## Decisions made:
 - Reallocating tasks
+- Shift from php to node.js
+- To containerize application using Docker
 
 ## Blockers/Resolutions:
 - N/A
