@@ -33,7 +33,7 @@ The system supports course planning, progress tracking, and role-based features 
 
 Use the links below to explore project progress and development:
 
-- 📌 [[Student Course Planner – Full Stack Implementation]]
+- 📌 [[Student Course Planner – Full Stack Implementation Update]]
 - 📅 [[Week 1: Jan 26th to 30th]]
 - 📅 [[Week 2: Feb 20th]]
 - 📅 [[Week 2: Feb 27th]]
