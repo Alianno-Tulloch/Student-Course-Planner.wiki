@@ -1,10 +1,10 @@
-**Project Progress Overview**
+# **Project Progress Overview**
 
 At this stage, the Student Course Planner application is nearly complete, with both the frontend and backend fully implemented and successfully integrated. The system now functions as a complete full-stack application, with only minor issues and refinements remaining.
 
 This phase focused on finalizing core features, connecting all components, and ensuring smooth interaction between the user interface and the database.
 
-**Backend Development (Completed)**
+# **Backend Development (Completed)**
 
 The backend is built using Node.js and follows a structured approach using:
 
@@ -23,7 +23,7 @@ Connection to Supabase PostgreSQL database
 
 The backend is now fully functional and supports all required operations for the application.
 
-**Database Implementation (Supabase)**
+# **Database Implementation (Supabase)**
 
 The database has been fully implemented using Supabase (PostgreSQL), based on the design from Milestone 2.
 
@@ -43,7 +43,7 @@ GPA calculations and academic progress tracking
 
 All tables are connected using proper relationships (foreign keys), ensuring data consistency and realistic data modeling.
 
-**Frontend Development (Completed)**
+# **Frontend Development (Completed)**
 
 The frontend is now fully developed and includes multiple pages:
 
@@ -65,7 +65,7 @@ Degree progress tracking (core vs elective separation)
 Teacher gradebook interface
 Basic authentication flow
 
-**Full Stack Integration**
+# **Full Stack Integration**
 
 One of the biggest achievements in this phase was successfully connecting:
 
@@ -83,7 +83,7 @@ Results are returned and displayed on the UI
 
 This confirms that the application is functioning as a complete system.
 
-**Key Features Implemented**
+# **Key Features Implemented**
 
 Some of the main completed features include:
 
@@ -96,7 +96,7 @@ Admin interface for managing data
 
 These features align with the original project goals and user stories defined earlier in the project.
 
-**Minor Issues / Improvements**
+# **Minor Issues / Improvements**
 
 Although the system is mostly complete, a few small areas can still be improved:
 
@@ -105,25 +105,26 @@ UI polish and responsiveness
 Input validation improvements
 Cleanup of unused or placeholder code
 Better authentication/security (if extended further)
-📈 Overall Status
+
+# **Overall Status**
 
 At this point:
 
-✅ Backend is complete
-✅ Database is implemented and connected
-✅ Frontend is fully functional
-✅ Full-stack integration is working
+* Backend is complete
+* Database is implemented and connected
+* Frontend is fully functional
+* Full-stack integration is working
 
 The application is now in a near-final state, ready for demonstration and final submission.
 
-**Next Steps**
+# **Next Steps**
 
 Final testing across all features
 Fix minor bugs and edge cases
 Improve UI/UX where needed
 Prepare presentation/demo
 
-**Reflection**
+# **Reflection**
 
 This phase demonstrated how all components of a full-stack application come together. Moving from separate frontend, backend, and database designs into a fully integrated system helped reinforce concepts such as API communication, database relationships, and application structure.
 
