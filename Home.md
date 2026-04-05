@@ -36,7 +36,3 @@ Use the links below to explore project progress and development:
 - Tolulope Roluga  
 
 ---
-
-## 📌 Notes
-
-This wiki documents the development process, design decisions, and progress across all project
