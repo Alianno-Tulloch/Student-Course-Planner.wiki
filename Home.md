@@ -29,12 +29,6 @@ Use the links below to explore project progress and development:
 
 ---
 
-## 🛠️ Current Status
-
-The project is now **nearly complete**, with full frontend, backend, and database integration. Most core features are implemented and working, with only minor improvements remaining.
-
----
-
 ## 👥 Team
 
 - Kyle Cordy  
