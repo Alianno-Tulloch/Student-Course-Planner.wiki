@@ -1,3 +1,5 @@
+🎓 Student Course Planner
+
 Welcome to the Student Course Planner project wiki.
 
 This project is a full-stack web application designed to help students plan, organize, and track their academic courses. It allows users to search for courses, build schedules, monitor degree progress, and manage academic information in one place.
