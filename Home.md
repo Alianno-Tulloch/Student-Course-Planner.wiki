@@ -1,4 +1,4 @@
-🎓 Student Course Planner
+# 🎓 Student Course Planner
 
 Welcome to the Student Course Planner project wiki.
 
