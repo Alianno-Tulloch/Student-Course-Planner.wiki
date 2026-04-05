@@ -18,17 +18,6 @@ The system supports course planning, progress tracking, and role-based features 
 
 ---
 
-## ✨ Key Features
-
-- 🔍 Search and browse courses  
-- 📅 Build and manage a course schedule  
-- 📊 Track degree progress (core vs electives)  
-- 👨‍🏫 Teacher gradebook and GPA calculation  
-- 🔐 User login and signup system  
-- ⚙️ Admin functionality  
-
----
-
 ## 📂 Wiki Pages
 
 Use the links below to explore project progress and development:
